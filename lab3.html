@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document Object Model</title>
+
+    <style>
+        #box {
+            padding: 20px;
+            text-align: center;
+            border: 2px solid black;
+        }
+
+        #image {
+            width: 200px;
+            height: 300px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="box">
+        <h2 id="title">Welcome to the Document Object Model</h2>
+
+        <p id="message">
+            This is an example of the Document Object Model.
+        </p>
+
+        <img id="image"
+             src="https://images.unsplash.com/photo-1556761175-b413da4baf72"
+             alt="Business">
+
+        <br><br>
+
+        <button onclick="changeContent()">Change Content</button>
+        <button onclick="changeImage()">Change Image</button>
+        <button onclick="changeClass()">Change Class</button>
+    </div>
+
+    <script>
+        function changeContent() {
+            document.getElementById("title").innerHTML="Hello Student";
+            document.getElementById("message").innerHTML=
+                "This is Document Object Manipulator.";
+        }
+
+        function changeImage() {
+            document.getElementById("image").src="file:///C:/Users/aiml/Downloads/photo-1486406146926-c627a92ad1ab.avif";
+        }
+
+        function changeClass() {
+            document.getElementById("box").style.backgroundColor = "lightblue";
+            document.getElementById("box").style.color = "darkblue";
+        }
+    </script>
+
+</body>
+</html>

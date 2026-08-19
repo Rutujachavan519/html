@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Animation </title>
+    <style>
+        .box {
+            width:100px;
+            height:100px;
+            background-color: red;
+
+            animation:after 2s infinite;
+        }
+
+        @keyframes move{
+            from{
+                transform:translateX(0);
+
+            }
+            to{
+                transform:translateX(300px);
+            }
+        }
+    </style>
+    </html>
+</head>
+
+    <body>
+        <div class="box"></div>
+    </body>
+</html>
